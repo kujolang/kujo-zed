@@ -1,0 +1,16 @@
+id = "kujo"
+name = "Kujo"
+version = "0.1.0"
+schema_version = 1
+authors = ["Kujolang <contact@kujolang.ai>"]
+description = "Kujo syntax highlighting, outline, indentation and language server support."
+repository = "https://github.com/kujolang/kujo-zed"
+
+[grammars.kujo]
+repository = "https://github.com/kujolang/tree-sitter-kujo"
+rev = "e06f0d6defaa111d90d342020efe2837cc6e3da3"
+
+[language_servers.kujo]
+name = "Kujo"
+languages = ["Kujo"]
+language_ids = { Kujo = "kujo" }
